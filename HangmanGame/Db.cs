@@ -4,12 +4,12 @@ namespace HangmanGame
 {
     static class Db
     {
-        const string Holbolt = "server=localhost;user=root;password=Monhoo_0819;database=hangman;charset=utf8mb4;";
+        const string Holbolt = "server=localhost;user=root;password=Monhoo0819;database=hangman_db;charset=utf8mb4;";
 
         public static void UgNemeh(string ug, string sedev)
         {
             using (var c = new MySqlConnection(Holbolt))
-            {
+            { 
                 c.Open();
                 var cmd = new MySqlCommand("INSERT INTO ugnuud (ug, sedev) VALUES (@u, @s)", c);
                 cmd.Parameters.AddWithValue("@u", ug);
