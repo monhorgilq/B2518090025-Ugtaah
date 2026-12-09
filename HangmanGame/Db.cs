@@ -4,7 +4,7 @@ namespace HangmanGame
 {
     static class Db
     {
-        const string Holbolt = "server=localhost;user=root;password=MySQL iin PASSWORD;database=hangman;charset=utf8mb4;";
+        const string Holbolt = "server=localhost;user=root;password=Monhoo_0819;database=hangman;charset=utf8mb4;";
 
         public static void UgNemeh(string ug, string sedev)
         {
